@@ -1,1 +1,1 @@
-W for AI company Aureven showcasing company projects built
+We for AI company Aureven showcasing company projects built
