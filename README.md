@@ -1,1 +1,1 @@
-Website for AI company Aureven showcasing company projects built
+W for AI company Aureven showcasing company projects built
